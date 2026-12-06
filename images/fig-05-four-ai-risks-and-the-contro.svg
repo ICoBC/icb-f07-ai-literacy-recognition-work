@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Four AI risks and the control for each</title>
+  <desc>Four boxes in a row, each pairing a risk with a control: bias with monitoring and human review, fabrication with checking against authoritative sources, privacy with data minimisation and approved tools, over-reliance with spot checks and clear responsibility.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Bias</text>
+  <rect x="220" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="305" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Fabrication</text>
+  <rect x="410" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="495" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Privacy</text>
+  <rect x="600" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="685" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Over-reliance</text>
+  <line x1="115" y1="100" x2="115" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="305" y1="100" x2="305" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="495" y1="100" x2="495" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="685" y1="100" x2="685" y2="150" stroke="#02375B" stroke-width="2"/>
+  <rect x="30" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Test results across</text>
+  <text x="115" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">groups, keep human</text>
+  <text x="115" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">review and a route</text>
+  <text x="115" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">to appeal</text>
+  <rect x="220" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="305" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Check claims against</text>
+  <text x="305" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">official sources, do</text>
+  <text x="305" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">not rely on detectors</text>
+  <text x="305" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for decisions</text>
+  <rect x="410" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="495" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Share the minimum</text>
+  <text x="495" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">data, use approved</text>
+  <text x="495" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">tools, ask your data</text>
+  <text x="495" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">protection officer</text>
+  <rect x="600" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="685" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Spot checks, rotate</text>
+  <text x="685" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">reviewers, log</text>
+  <text x="685" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">changes, name who</text>
+  <text x="685" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">is responsible</text>
+  <text x="400" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Orange: risk. Lime: control.</text>
+  <text x="400" y="360" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Every control keeps a person accountable for the result.</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>AI touchpoints across issue, assess and verify</title>
+  <desc>Three connected columns labelled Issue, Assess and Verify, each with example AI touchpoints. Issue lists content drafting and skills inference. Assess lists assessment support and feedback. Verify lists verification checks and agents. A navy circle with three open arcs below the columns represents recognition and trust.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="230" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="145" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issue</text>
+  <rect x="285" y="30" width="230" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Assess</text>
+  <rect x="540" y="30" width="230" height="40" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="655" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Verify</text>
+  <rect x="30" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="145" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Content drafting</text>
+  <rect x="30" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="145" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Skills inference</text>
+  <rect x="285" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="400" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment support</text>
+  <rect x="285" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="400" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Feedback drafting</text>
+  <rect x="540" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="655" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Verification checks</text>
+  <rect x="540" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="655" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">AI agents</text>
+  <line x1="145" y1="240" x2="145" y2="270" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="400" y1="240" x2="400" y2="270" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="655" y1="240" x2="655" y2="270" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="145" y1="270" x2="655" y2="270" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="400" y1="270" x2="400" y2="300" stroke="#D8E2E9" stroke-width="2"/>
+  <circle cx="400" cy="360" r="38" fill="#02375B"/>
+  <path d="M 362 360 A 38 38 0 0 1 438 360" fill="none" stroke="#B1CF37" stroke-width="4" transform="translate(0,-14) scale(1,1)"/>
+  <path d="M 436 332 A 54 54 0 0 1 436 388" fill="none" stroke="#F78222" stroke-width="4"/>
+  <path d="M 380 408 A 54 54 0 0 1 350 322" fill="none" stroke="#5DCAE7" stroke-width="4"/>
+  <text x="400" y="365" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Trust</text>
+  <text x="400" y="438" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each touchpoint needs human oversight to protect trust</text>
+</svg>

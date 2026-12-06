@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Risk levels in the EU AI Act and where recognition work sits</title>
+  <desc>A stepped pyramid of four levels: prohibited practices at the top, high-risk systems, transparency duties, and minimal obligations at the base. Education and employment decisions are labelled as examples at the high-risk level.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="300" y="30" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Prohibited</text>
+  <text x="400" y="84" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">unacceptable practices</text>
+  <rect x="230" y="115" width="340" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="148" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">High-risk</text>
+  <text x="400" y="172" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">strict requirements before and during use</text>
+  <rect x="160" y="210" width="480" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Transparency duties</text>
+  <text x="400" y="264" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for example telling people they deal with AI</text>
+  <rect x="90" y="295" width="620" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="327" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Minimal specific obligations</text>
+  <text x="400" y="349" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">AI literacy duty still applies to organisations</text>
+  <rect x="590" y="125" width="190" height="60" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="685" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Education and</text>
+  <text x="685" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">employment decisions</text>
+  <line x1="570" y1="155" x2="588" y2="155" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="410" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Simplified overview. Check the Regulation for the full rules.</text>
+</svg>

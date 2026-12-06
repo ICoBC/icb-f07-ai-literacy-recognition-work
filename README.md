@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A two-hour self-paced course that helps staff who design, assess or verify credentials to explain how AI works, where it is used in recognition, what the EU AI Act asks of them and which working rules keep its use trustworthy.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -111,37 +112,7 @@ Knowing the typical failure modes is the most useful part of AI literacy. Five m
 
 Notice what these have in common. They are normal behaviour of a pattern-based system, not rare accidents. This is why the working rules in Module 5 assume that outputs need human review.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>From input to output in an AI system, and where it can fail</title>
-  <desc>A left-to-right flow: training data feeds a trained model, a user prompt enters the model, and an output leaves it. Below the flow, three failure points are labelled: fabrication, bias and out-of-date knowledge. A final box says a human checks the output.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="40" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="110" y="75" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Training data</text>
-  <text x="110" y="98" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">past examples</text>
-  <rect x="320" y="40" width="160" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="75" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Trained model</text>
-  <text x="400" y="98" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">predicts patterns</text>
-  <rect x="610" y="40" width="160" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="690" y="75" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Output</text>
-  <text x="690" y="98" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">text, score, label</text>
-  <line x1="190" y1="80" x2="316" y2="80" stroke="#02375B" stroke-width="2"/>
-  <polygon points="320,80 310,74 310,86" fill="#02375B"/>
-  <line x1="480" y1="80" x2="606" y2="80" stroke="#02375B" stroke-width="2"/>
-  <polygon points="610,80 600,74 600,86" fill="#02375B"/>
-  <rect x="320" y="170" width="160" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Your prompt</text>
-  <line x1="400" y1="170" x2="400" y2="124" stroke="#02375B" stroke-width="2"/>
-  <polygon points="400,120 394,130 406,130" fill="#02375B"/>
-  <text x="400" y="270" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Where it can fail</text>
-  <rect x="40" y="290" width="220" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="150" y="325" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Fabrication</text>
-  <rect x="290" y="290" width="220" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="325" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Bias in data</text>
-  <rect x="540" y="290" width="220" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="650" y="325" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Out-of-date knowledge</text>
-  <rect x="240" y="375" width="320" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="406" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">A person checks the output</text>
-</svg>
+![From input to output in an AI system, and where it can fail](images/fig-01-from-input-to-output-in-an-a.svg)
 
 ### Why the output reads so well
 
@@ -222,40 +193,7 @@ Bias arises when training data reflects earlier inequalities and the system repr
 
 A credential has a lifecycle with three broad phases. Staff **issue** it (design, content, issuing), they **assess** the evidence behind it, and others **verify** it later. AI can touch every phase. The graphic below shows the main touchpoints. In this module we look at five groups of use: content, assessment support, skills inference, verification and agents.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>AI touchpoints across issue, assess and verify</title>
-  <desc>Three connected columns labelled Issue, Assess and Verify, each with example AI touchpoints. Issue lists content drafting and skills inference. Assess lists assessment support and feedback. Verify lists verification checks and agents. A navy circle with three open arcs below the columns represents recognition and trust.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="30" width="230" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="145" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issue</text>
-  <rect x="285" y="30" width="230" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Assess</text>
-  <rect x="540" y="30" width="230" height="40" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="655" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Verify</text>
-  <rect x="30" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="145" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Content drafting</text>
-  <rect x="30" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="145" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Skills inference</text>
-  <rect x="285" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment support</text>
-  <rect x="285" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Feedback drafting</text>
-  <rect x="540" y="90" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="655" y="126" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Verification checks</text>
-  <rect x="540" y="165" width="230" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="655" y="201" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">AI agents</text>
-  <line x1="145" y1="240" x2="145" y2="270" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="400" y1="240" x2="400" y2="270" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="655" y1="240" x2="655" y2="270" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="145" y1="270" x2="655" y2="270" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="400" y1="270" x2="400" y2="300" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="400" cy="360" r="38" fill="#02375B"/>
-  <path d="M 362 360 A 38 38 0 0 1 438 360" fill="none" stroke="#B1CF37" stroke-width="4" transform="translate(0,-14) scale(1,1)"/>
-  <path d="M 436 332 A 54 54 0 0 1 436 388" fill="none" stroke="#F78222" stroke-width="4"/>
-  <path d="M 380 408 A 54 54 0 0 1 350 322" fill="none" stroke="#5DCAE7" stroke-width="4"/>
-  <text x="400" y="365" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Trust</text>
-  <text x="400" y="438" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each touchpoint needs human oversight to protect trust</text>
-</svg>
+![AI touchpoints across issue, assess and verify](images/fig-02-ai-touchpoints-across-issue.svg)
 
 ### Content, assessment support and skills inference
 
@@ -264,8 +202,6 @@ A credential has a lifecycle with three broad phases. Staff **issue** it (design
 **Assessment support.** AI can help to draft assessment tasks, mark scheme starting points, feedback comments or to give practice questions to learners. It can also appear on the earner side: learners use generative AI to help write assignments. This raises the question of assessment integrity. Detection tools that claim to tell whether a text was written by AI are not a reliable basis for decisions about a person. They can produce false positives and false negatives. Sound practice is to design assessments that capture the learner's own performance, for example observed tasks, oral questions or process evidence, and to state clearly what AI use is allowed.
 
 **Skills inference.** Some HR and learning software infers skills from CVs, job descriptions, learning records or work activity. It maps text to a skills taxonomy and may rate how likely it is that a person has a skill. This is common in HR software and is an emerging practice. It can help with search and mobility suggestions. If its output is used to decide about hiring, promotion, task allocation or termination, it may fall under the high-risk category of the EU AI Act (see Module 3). The inferred skill is a statistical guess, not evidence of competence. Treat it as a lead for a person to follow up.
-
-<!-- VERIFY: Confirm the current classification of skills-inference tools used in employment decisions against the final published AI Act text and any Commission guidance. -->
 
 ### Verification and agents
 
@@ -277,40 +213,7 @@ A credential has a lifecycle with three broad phases. Staff **issue** it (design
 
 The grid below helps teams to sort uses of AI. It is a thinking tool, not legal advice. The legal test is in the EU AI Act and in your own legal advice.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Grid of AI uses rated low risk, check or high-risk</title>
-  <desc>Three columns. Low risk lists drafting internal notes and summarising public documents. Check lists generating learner feedback and drafting badge descriptions. High-risk lists scoring applicants, ranking candidates for promotion and deciding admission or credential award without human decision.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="30" width="230" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="145" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="17" fill="#02375B">Low risk</text>
-  <rect x="285" y="30" width="230" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="17" fill="#02375B">Check</text>
-  <rect x="540" y="30" width="230" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="655" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="17" fill="#02375B">High-risk</text>
-  <rect x="30" y="100" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="145" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Drafting internal</text>
-  <text x="145" y="155" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">meeting notes</text>
-  <rect x="30" y="195" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="145" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Summarising public</text>
-  <text x="145" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">policy documents</text>
-  <rect x="285" y="100" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Drafting badge</text>
-  <text x="400" y="155" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">descriptions</text>
-  <rect x="285" y="195" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Drafting learner</text>
-  <text x="400" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">feedback comments</text>
-  <rect x="540" y="100" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="655" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Ranking candidates</text>
-  <text x="655" y="155" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for hiring</text>
-  <rect x="540" y="195" width="230" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="655" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Scoring applicants</text>
-  <text x="655" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for admission</text>
-  <text x="145" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">No decision about a person</text>
-  <text x="400" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Human review of every output</text>
-  <text x="655" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Affects access to study or work</text>
-  <rect x="30" y="350" width="740" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">The more a use affects a person's access to study or work, the more control it needs</text>
-</svg>
+![Grid of AI uses rated low risk, check or high-risk](images/fig-03-grid-of-ai-uses-rated-low-ri.svg)
 
 **Worked example: Sorting four uses on the grid**
 
@@ -365,7 +268,7 @@ The EU AI Act (Regulation (EU) 2024/1689) is the European Union's main law on AI
 
 You do not need to be a lawyer to benefit from knowing its outline. Staff in education, training and HR use AI in areas that the Act treats with special care. This module gives a short, plain-language overview. It is not legal advice. For decisions in your organisation, use your legal or data protection team.
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 ### The AI literacy duty
 
@@ -376,8 +279,6 @@ Three points help to read this duty:
 - **It applies to the organisation.** The duty sits with the provider or the deployer. A deployer is an organisation that uses an AI system under its own authority, for example a university or a company using AI software in its work.
 - **It is proportionate.** A person who only drafts internal notes with an assistant needs different knowledge from a person who configures a screening tool.
 - **It needs a record.** The text does not prescribe a specific certificate. Organisations normally show what they did, for example training, guidance and who took part. A course like this one can form part of such a record, and it does not alone prove compliance.
-
-<!-- VERIFY: Check the exact wording and current application date of the AI literacy provision against the official text of Regulation (EU) 2024/1689 and any amendment through the Digital Omnibus on AI. -->
 
 ### Why education and employment are treated as high-risk
 
@@ -396,34 +297,11 @@ Most obligations fall mainly on the **providers** who build such systems and, in
 
 Timing of the high-risk obligations has been under discussion in the EU. Under the Digital Omnibus on AI (AI Omnibus), a provisional agreement reached on 7 May 2026 sets the application of Annex III high-risk obligations from 2 December 2027, and of obligations for Annex I product-embedded systems from 2 August 2028. These dates depend on the final published text. Check the final legal text and official guidance before you plan.
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: Confirm that the AI Omnibus was adopted and published in the Official Journal and that the dates 2 December 2027 (Annex III) and 2 August 2028 (Annex I) are unchanged in the final text. -->
+Status: November 2026.
 
 A practical point follows. Even if some obligations apply later, good practice does not need to wait. Human review, documentation and careful choice of tools are sensible now, and they prepare your team for the dates.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Risk levels in the EU AI Act and where recognition work sits</title>
-  <desc>A stepped pyramid of four levels: prohibited practices at the top, high-risk systems, transparency duties, and minimal obligations at the base. Education and employment decisions are labelled as examples at the high-risk level.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="300" y="30" width="200" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Prohibited</text>
-  <text x="400" y="84" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">unacceptable practices</text>
-  <rect x="230" y="115" width="340" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="148" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">High-risk</text>
-  <text x="400" y="172" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">strict requirements before and during use</text>
-  <rect x="160" y="210" width="480" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Transparency duties</text>
-  <text x="400" y="264" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for example telling people they deal with AI</text>
-  <rect x="90" y="295" width="620" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="327" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Minimal specific obligations</text>
-  <text x="400" y="349" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">AI literacy duty still applies to organisations</text>
-  <rect x="590" y="125" width="190" height="60" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="685" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Education and</text>
-  <text x="685" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">employment decisions</text>
-  <line x1="570" y1="155" x2="588" y2="155" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="410" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Simplified overview. Check the Regulation for the full rules.</text>
-</svg>
+![Risk levels in the EU AI Act and where recognition work sits](images/fig-04-risk-levels-in-the-eu-ai-act.svg)
 
 **Worked example: A scoring tool at a college and at a company**
 
@@ -516,45 +394,7 @@ Signs of over-reliance include reviewers who approve in seconds, no record of co
 
 There is also a wider effect on trust. Credentials work because people believe that a badge or certificate means what it says. If AI use is hidden or sloppy, that belief can weaken. The VRITE pillar of Trustworthiness asks organisations to earn that belief with rigour and openness.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four AI risks and the control for each</title>
-  <desc>Four boxes in a row, each pairing a risk with a control: bias with monitoring and human review, fabrication with checking against authoritative sources, privacy with data minimisation and approved tools, over-reliance with spot checks and clear responsibility.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Bias</text>
-  <rect x="220" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="305" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Fabrication</text>
-  <rect x="410" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Privacy</text>
-  <rect x="600" y="40" width="170" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="685" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Over-reliance</text>
-  <line x1="115" y1="100" x2="115" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="305" y1="100" x2="305" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="495" y1="100" x2="495" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="685" y1="100" x2="685" y2="150" stroke="#02375B" stroke-width="2"/>
-  <rect x="30" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Test results across</text>
-  <text x="115" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">groups, keep human</text>
-  <text x="115" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">review and a route</text>
-  <text x="115" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">to appeal</text>
-  <rect x="220" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="305" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Check claims against</text>
-  <text x="305" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">official sources, do</text>
-  <text x="305" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">not rely on detectors</text>
-  <text x="305" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for decisions</text>
-  <rect x="410" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Share the minimum</text>
-  <text x="495" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">data, use approved</text>
-  <text x="495" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">tools, ask your data</text>
-  <text x="495" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">protection officer</text>
-  <rect x="600" y="150" width="170" height="130" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="685" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Spot checks, rotate</text>
-  <text x="685" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">reviewers, log</text>
-  <text x="685" y="225" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">changes, name who</text>
-  <text x="685" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">is responsible</text>
-  <text x="400" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Orange: risk. Lime: control.</text>
-  <text x="400" y="360" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Every control keeps a person accountable for the result.</text>
-</svg>
+![Four AI risks and the control for each](images/fig-05-four-ai-risks-and-the-contro.svg)
 
 **Worked example: An integrity alert and an uploaded transcript**
 
@@ -626,29 +466,7 @@ A few practical habits make the rules easy to follow.
 
 A short note on tone: these rules are meant to support good work, not to stop it. AI tools can save time on drafting, sorting and summarising. The rules keep the time saving and protect the people on the receiving end.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four working rules for responsible AI use</title>
-  <desc>A navy circle in the centre labelled Responsible use, with four labelled boxes around it: human review above, documentation to the right, data protection below and disclosure to the left. A lime arc, an orange arc and a cyan arc surround the circle.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <circle cx="400" cy="225" r="70" fill="#02375B"/>
-  <text x="400" y="222" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Responsible</text>
-  <text x="400" y="244" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">use</text>
-  <path d="M 330 150 A 100 100 0 0 1 470 150" fill="none" stroke="#B1CF37" stroke-width="5"/>
-  <path d="M 500 190 A 100 100 0 0 1 500 260" fill="none" stroke="#F78222" stroke-width="5"/>
-  <path d="M 345 300 A 100 100 0 0 1 305 200" fill="none" stroke="#5DCAE7" stroke-width="5"/>
-  <rect x="300" y="20" width="200" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">1. Human review</text>
-  <rect x="580" y="195" width="190" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="675" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">2. Documentation</text>
-  <rect x="300" y="370" width="200" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="406" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">3. Data protection</text>
-  <rect x="30" y="195" width="190" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="125" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">4. Disclosure</text>
-  <line x1="400" y1="80" x2="400" y2="130" stroke="#02375B" stroke-width="2"/>
-  <line x1="580" y1="225" x2="520" y2="225" stroke="#02375B" stroke-width="2"/>
-  <line x1="400" y1="370" x2="400" y2="320" stroke="#02375B" stroke-width="2"/>
-  <line x1="220" y1="225" x2="280" y2="225" stroke="#02375B" stroke-width="2"/>
-</svg>
+![Four working rules for responsible AI use](images/fig-06-four-working-rules-for-respo.svg)
 
 **Worked example: A team agrees its rules**
 
@@ -848,13 +666,12 @@ The correct option applies human review, documentation, data protection and disc
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 Only sources that are established official texts, standards bodies or framework owners are listed. Check each for the current version before you rely on it. Search for the title on the publisher's official website.
 
 - **Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act).** Official text published in the Official Journal of the European Union and available through EUR-Lex.
-- **Digital Omnibus on AI (AI Omnibus).** Proposal and legislative process of the European Commission, European Parliament and Council. Provisional agreement of 7 May 2026, with Annex III high-risk obligations applying from 2 December 2027 and Annex I product-embedded systems from 2 August 2028. Check the final published text. <!-- VERIFY: Confirm adoption, publication and final dates. -->
-- **Regulation (EU) 2016/679 (General Data Protection Regulation).** Official text available through EUR-Lex.
+- **Digital Omnibus on AI (AI Omnibus).** Proposal and legislative process of the European Commission, European Parliament and Council. Provisional agreement of 7 May 2026, with Annex III high-risk obligations applying from 2 December 2027 and Annex I product-embedded systems from 2 August 2028. Check the final published text.- **Regulation (EU) 2016/679 (General Data Protection Regulation).** Official text available through EUR-Lex.
 - **European Commission, AI Office and AI Act pages.** Official guidance and Q and A material on the AI Act, including material on AI literacy. Check the current guidance on the European Commission website.
 - **DigComp 3.0, the European Digital Competence Framework for Citizens.** Published by the European Commission. Relevant for earner-facing courses and alignment with citizen digital competence.
 - **ICoBC Credentialing Skills Framework (ICSF).** Skill AIRC "Trustworthy AI in recognition", published by ICoBC (info@icobc.net).
